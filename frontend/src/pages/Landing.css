@@ -1,0 +1,132 @@
+.landing {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.landing-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.25rem 2rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.landing-logo {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: #fff;
+  letter-spacing: -0.02em;
+}
+
+.landing-nav {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.landing-nav-link {
+  color: #b8b8c0;
+  font-size: 0.95rem;
+  padding: 0.5rem 0.75rem;
+}
+
+.landing-nav-link:hover {
+  color: #fff;
+  text-decoration: none;
+}
+
+.landing-nav-btn {
+  padding: 0.6rem 1.25rem;
+  background: rgba(126, 184, 218, 0.25);
+  border: 1px solid rgba(126, 184, 218, 0.5);
+  border-radius: 8px;
+  color: #7eb8da;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.landing-nav-btn:hover {
+  background: rgba(126, 184, 218, 0.35);
+  color: #fff;
+  text-decoration: none;
+}
+
+.landing-hero {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 3rem 1.5rem;
+  max-width: 36rem;
+  margin: 0 auto;
+}
+
+.landing-title {
+  font-size: clamp(1.75rem, 4vw, 2.25rem);
+  font-weight: 700;
+  line-height: 1.25;
+  margin: 0 0 1rem;
+  color: #fff;
+  letter-spacing: -0.02em;
+}
+
+.landing-subtitle {
+  color: #b8b8c0;
+  font-size: 1.05rem;
+  line-height: 1.6;
+  margin: 0 0 2rem;
+}
+
+.landing-cta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.landing-cta-primary {
+  padding: 0.85rem 1.75rem;
+  background: linear-gradient(135deg, #0f3460 0%, #16213e 100%);
+  border: 1px solid rgba(126, 184, 218, 0.5);
+  border-radius: 10px;
+  color: #e8e8e8;
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.landing-cta-primary:hover {
+  border-color: #7eb8da;
+  color: #fff;
+  text-decoration: none;
+}
+
+.landing-cta-secondary {
+  padding: 0.85rem 1.75rem;
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 10px;
+  color: #b8b8c0;
+  font-weight: 500;
+  font-size: 1rem;
+}
+
+.landing-cta-secondary:hover {
+  border-color: rgba(255, 255, 255, 0.4);
+  color: #fff;
+  text-decoration: none;
+}
+
+.landing-footer {
+  padding: 1.5rem 2rem;
+  text-align: center;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.landing-footer p {
+  margin: 0;
+  font-size: 0.85rem;
+  color: rgba(184, 184, 192, 0.7);
+}
